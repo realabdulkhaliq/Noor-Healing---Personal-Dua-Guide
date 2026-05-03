@@ -1,0 +1,56 @@
+[
+  {
+    "title": "For Relief from Grief and Sorrow",
+    "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
+    "translation_en": "O Allah, I seek refuge in You from anxiety and sorrow, weakness and laziness, miserliness and cowardice, the burden of debts and from being overpowered by men.",
+    "translation_ur": "اے اللہ! میں غم اور حزن سے، عجز اور سستی سے، بخل اور بزدلی سے، قرض کے بوجھ سے اور لوگوں کے دباؤ سے تیری پناہ مانگتا ہوں۔",
+    "context": "Recommended when feeling overwhelmed by life's burdens or deep sadness.",
+    "moods": ["sad", "anxious", "stressed"],
+    "source": "Sahih Bukhari"
+  },
+  {
+    "title": "Dua of Yunus (A.S) in Distress",
+    "arabic": "لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+    "translation_en": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
+    "translation_ur": "تیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ہی ظالموں میں سے تھا۔",
+    "context": "A powerful dua for any difficulty, hardship or when seeking a way out of a tight situation.",
+    "moods": ["sad", "stressed", "seeking forgiveness"],
+    "source": "Quran 21:87"
+  },
+  {
+    "title": "For Peace and Contentment",
+    "arabic": "رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي",
+    "translation_en": "My Lord, expand for me my breast [with assurance] and ease for me my task.",
+    "translation_ur": "اے میرے رب! میرا سینہ میرے لیے کھول دے اور میرے کام کو میرے لیے آسان کر دے۔",
+    "context": "Asked by Musa (A.S). Perfect for anxiety, public speaking, or before starting something difficult.",
+    "moods": ["anxious", "stressed"],
+    "source": "Quran 20:25-26"
+  },
+  {
+    "title": "For Gratitude and Favours",
+    "arabic": "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ",
+    "translation_en": "My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents.",
+    "translation_ur": "اے میرے رب! مجھے توفیق دے کہ میں تیری ان نعمتوں کا شکر ادا کروں جو تو نے مجھ پر اور میرے والدین پر کی ہیں۔",
+    "context": "Recite when feeling blessed or happy to maintain a heart of gratitude.",
+    "moods": ["grateful", "happy"],
+    "source": "Quran 27:19"
+  },
+  {
+    "title": "For Healing and Health",
+    "arabic": "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ",
+    "translation_en": "Indeed, adversity has touched me, and you are the Most Merciful of the merciful.",
+    "translation_ur": "بے شک مجھے تکلیف پہنچی ہے اور تو سب رحم کرنے والوں سے بڑھ کر رحم کرنے والا ہے۔",
+    "context": "Dua of Ayub (A.S) when he was ill. Best for when you are feeling sick or in physical pain.",
+    "moods": ["sick", "sad"],
+    "source": "Quran 21:83"
+  },
+  {
+    "title": "Seeking Forgiveness",
+    "arabic": "رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+    "translation_en": "Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.",
+    "translation_ur": "اے ہمارے رب! ہم نے اپنی جانوں پر ظلم کیا اور اگر تو ہمیں معاف نہ کرے گا اور ہم پر رحم نہ فرمائے گا تو ہم ضرور نقصان اٹھانے والوں میں سے ہو جائیں گے۔",
+    "context": "Recite when seeking repentance for mistakes and sins.",
+    "moods": ["seeking forgiveness"],
+    "source": "Quran 7:23"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "entities": {
+    "Dua": {
+      "title": "Dua",
+      "description": "A spiritual supplication categorized by mood and state of heart.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "arabic": { "type": "string" },
+        "translation_en": { "type": "string" },
+        "translation_ur": { "type": "string" },
+        "context": { "type": "string" },
+        "moods": { 
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "source": { "type": "string" }
+      },
+      "required": ["title", "arabic", "translation_en", "moods"]
+    }
+  },
+  "firestore": {
+    "duas/{duaId}": {
+      "schema": "Dua",
+      "description": "Collection of all duas available in the guide."
+    }
+  }
+}

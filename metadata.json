@@ -1,0 +1,8 @@
+{
+  "name": "Noor Healing - Personal Dua Guide",
+  "description": "An AI-powered healing companion that detects your emotional state through reflection and recommends relevant Islamic duas for peace and spiritual well-being.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
